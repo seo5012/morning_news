@@ -1,0 +1,20 @@
+[project]
+name = "morning-market-news"
+version = "0.1.0"
+description = "Free daily US market-news digest delivered by email over MCP"
+requires-python = ">=3.11"
+dependencies = [
+  "mcp>=1.2.0,<2",
+  "requests>=2.32.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+py-modules = ["news_agent", "email_mcp_server"]
