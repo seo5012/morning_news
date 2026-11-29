@@ -14,6 +14,7 @@ def require_env(name):
     return value
 
 
+
 @mcp.tool()
 def send_email(subject: str, html_body: str) -> str:
     """Send the generated market digest as HTML email via SMTP."""

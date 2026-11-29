@@ -18,3 +18,4 @@ testpaths = ["tests"]
 
 [tool.setuptools]
 py-modules = ["news_agent", "email_mcp_server"]
+

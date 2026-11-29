@@ -19,6 +19,7 @@ DEFAULT_FEEDS = [
 ]
 
 
+
 def configured_feeds():
     value = os.getenv("NEWS_FEEDS", "").strip()
     return [item.strip() for item in value.split(",") if item.strip()] if value else DEFAULT_FEEDS

@@ -9,3 +9,5 @@ Get-Content "$ProjectRoot\.env" -ErrorAction Stop | ForEach-Object {
 }
 
 & "$ProjectRoot\.venv\Scripts\python.exe" "$ProjectRoot\news_agent.py"
+
+
